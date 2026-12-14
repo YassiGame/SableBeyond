@@ -12,6 +12,8 @@ import java.util.Set;
 public final class SableBeyondNeoForgeMixinPlugin implements IMixinConfigPlugin {
     private static final String CREATE_PACKAGE =
             "me.yassigame.sable_beyond.neoforge.mixin.compatibility.create.";
+    private static final String FARMERS_DELIGHT_PACKAGE =
+            "me.yassigame.sable_beyond.neoforge.mixin.compatibility.farmersdelight.";
 
     private static boolean isModLoadedEarly(String modId) {
         LoadingModList loading = FMLLoader.getLoadingModList();
@@ -30,6 +32,9 @@ public final class SableBeyondNeoForgeMixinPlugin implements IMixinConfigPlugin 
     public boolean shouldApplyMixin(String targetClassName, String mixinClassName) {
         if (mixinClassName.startsWith(CREATE_PACKAGE)) {
             return isModLoadedEarly("create");
+        }
+        if (mixinClassName.startsWith(FARMERS_DELIGHT_PACKAGE)) {
+            return isModLoadedEarly("farmersdelight");
         }
         return true;
     }

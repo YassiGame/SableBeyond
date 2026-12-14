@@ -22,7 +22,8 @@
     "compatibility.create.spout.SpoutDynamicMass",
     "compatibility.create.drain.DrainDynamicMass",
     "compatibility.create.basin.BasinTankDynamicMass",
-    "compatibility.create.water_wheel.WaterWheelMixin"
+    "compatibility.create.water_wheel.WaterWheelMixin",
+	"compatibility.farmersdelight.basket.BasketSubLevelPickup"
   ],
   "injectors": {
     "defaultRequire": 1
